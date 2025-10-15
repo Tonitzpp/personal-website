@@ -1,0 +1,256 @@
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:wght@400;600&display=swap');
+
+:root{
+    --cor-primaria: #1E201E;
+    --cor-secundaria: #697565;
+    --cor-terciaria: #22d4fd;
+    --cor-hover: #E2DFD0;
+
+    --fonte-primaria: 'Krona One', sans-serif;
+    --fonte-secundaria: 'Montserrat', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    background-color: var(--cor-primaria);
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    max-width: 100vw;
+    overflow-x: hidden;
+}
+
+/* ---------- CABEÇALHO ---------- */
+.cabecalho {
+    width: 100%;
+    background-color: var(--cor-secundaria);
+    padding: 2% 0;
+}
+
+.cabecalho__menu {
+    padding: 1%;
+    display: flex;
+    gap: 80px;
+    justify-content: flex-start;
+}
+
+.cabecalho__menu__link {
+    font-size: 1.5rem;
+    font-weight: 400;
+    font-family: var(--fonte-secundaria);
+    color: var(--cor-hover);
+    text-decoration: none;
+    display: inline-block; 
+    padding: 10px 15px; 
+    border-radius: 8px;
+}
+
+.cabecalho__menu__link:hover {
+    background-color: #998261;
+    cursor: pointer;
+}
+
+/* ---------- CONTEÚDO PRINCIPAL ---------- */
+.titulo {
+    color: var(--cor-secundaria);
+}
+
+.texto-destaque {
+    color: var(--cor-secundaria);
+}
+
+.apresentacao {
+    width: 100%;
+    padding: 8% 10%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.apresentacao__conteudo {
+    width: 50%; 
+    display: flex;
+    flex-direction: column;
+    gap: 40px; 
+}
+
+.apresentacao__conteudo__titulo {
+    color: #F9F3EF;
+    font-size: 2.25rem; 
+    font-family: var(--fonte-primaria);
+}
+
+.apresentacao__conteudo_subtitulo {
+    color: var(--cor-secundaria);
+    font-size: 1.0625rem;
+    font-family: var(--fonte-primaria);  
+    margin-top: 1px; 
+}
+
+.apresentacao__conteudo__paragrafo {
+    line-height: 1.6;
+    margin-left: 1.2rem;
+    font-size: 1.125rem;
+    font-family: var(--fonte-secundaria);
+}
+
+.apresentacao__links {
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 32px;
+}
+
+.apresentacao__links__subtitulo {
+    color: var(--cor-secundaria);
+    font-family: var(--fonte-primaria);
+    font-weight: 400;
+    font-size: 1.125rem;
+}
+
+.apresentacao__links__navegacao {
+    display: flex; 
+    justify-content: center;
+    gap: 16px;
+    border: 2px solid var(--cor-secundaria);
+    width: 50%;
+    text-align: center;
+    border-radius: 8px; 
+    font-size: 1.5rem;
+    font-weight: 600;
+    padding: 21.5px 15px; 
+    text-decoration: none; 
+    color: var(--cor-secundaria);
+    font-family: var(--fonte-secundaria);
+}
+
+.apresentacao__links__link:hover {
+    color: #F9F3EF;
+    background-color: var(--cor-secundaria);
+    padding: 4%;
+    cursor: pointer;
+}
+
+/* ---------- RODAPÉ ---------- */
+.rodape {
+    width: 100%;
+    background-color: var(--cor-secundaria);
+    color: #000;
+    text-align: center;
+    padding: 24px 0;
+    font-size: 1.5rem;
+    font-weight: 400;
+    font-family: var(--fonte-secundaria);
+}
+
+p {
+    color: #F9F3EF;
+}
+
+/* ---------- RESPONSIVIDADE GERAL ---------- */
+@media (max-width: 1200px) {
+
+    html, body {
+        overflow-x: hidden;
+    }
+
+    .cabecalho {
+        padding: 4% 0;
+    }
+
+    .cabecalho__menu {
+        gap: 40px;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .apresentacao {
+        flex-direction: column-reverse;
+        align-items: center;
+        padding: 8% 5%;
+        text-align: center;
+    }
+
+    .apresentacao__conteudo {
+        width: 100%;
+        align-items: center;
+    }
+
+    .apresentacao__links {
+        flex-direction: column;
+        width: 100%;
+        gap: 16px;
+    }
+
+    .apresentacao__links__navegacao {
+        width: 100%;
+        max-width: 350px;
+    }
+}
+
+/* ---------- CURRÍCULO ---------- */
+.curriculo__cabecalho {
+    margin-bottom: 2rem;
+}
+
+.curriculo__secao {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+}
+
+.experiencia {
+    border-left: 3px solid var(--cor-secundaria);
+    padding-left: 1.2rem;
+}
+
+.experiencia h3 {
+    color: #F9F3EF;
+    font-size: 1.3rem;
+    font-family: var(--fonte-secundaria);
+    margin-bottom: 0.3rem;
+}
+
+.experiencia span {
+    color: var(--cor-secundaria);
+    font-weight: 400;
+}
+
+.experiencia__detalhes {
+    color: #aaa;
+    font-size: 0.95rem;
+    margin-bottom: 0.8rem;
+}
+
+.experiencia__descricao {
+    color: #ddd;
+    font-family: var(--fonte-secundaria);
+    line-height: 1.6;
+    margin-left: 1.2rem;
+}
+
+.experiencia__descricao li {
+    margin-bottom: 0.4rem;
+}
+
+.experiencia__descricao__texto {
+    color: #ddd;
+    font-family: var(--fonte-secundaria);
+    line-height: 1.6;
+}
+
+/* ---------- CURRÍCULO - RESPONSIVO ---------- */
+@media (max-width: 1200px) {
+    .experiencia {
+        border-left: none;
+        border-top: 2px solid var(--cor-secundaria);
+        padding-left: 0;
+        padding-top: 1rem;
+    }
+}
